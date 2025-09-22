@@ -1,0 +1,12 @@
+com\example\core\dto\StudentRequest.class
+META-INF\extensions.idx
+com\example\core\CoreApplication.class
+com\example\core\web\PluginAdminController.class
+com\example\core\repository\StudentRepository.class
+com\example\core\web\StudentController.class
+com\example\core\service\PluginRuntimeService.class
+com\example\core\service\StudentService.class
+com\example\core\dto\StudentResponse.class
+com\example\core\web\plugin\PluginEndpointRegistrar.class
+com\example\core\domain\Student.class
+com\example\core\config\Pf4jConfig.class

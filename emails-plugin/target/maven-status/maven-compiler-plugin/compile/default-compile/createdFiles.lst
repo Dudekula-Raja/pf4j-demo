@@ -1,0 +1,5 @@
+com\example\plugins\emails\EmailsEndpoint.class
+META-INF\extensions.idx
+com\example\plugins\emails\EmailsConfiguration.class
+com\example\plugins\emails\EmailsPlugin.class
+com\example\plugins\emails\EmailsController.class

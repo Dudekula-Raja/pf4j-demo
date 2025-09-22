@@ -1,0 +1,5 @@
+com\example\plugins\leads\LeadsEndpoint.class
+com\example\plugins\leads\LeadsPlugin.class
+com\example\plugins\leads\LeadsConfiguration.class
+META-INF\extensions.idx
+com\example\plugins\leads\LeadsController.class

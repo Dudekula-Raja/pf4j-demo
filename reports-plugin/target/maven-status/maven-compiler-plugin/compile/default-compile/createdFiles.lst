@@ -1,0 +1,5 @@
+com\example\plugins\reports\ReportsConfiguration.class
+com\example\plugins\reports\ReportsController.class
+com\example\plugins\reports\ReportsEndpoint.class
+com\example\plugins\reports\ReportsPlugin.class
+META-INF\extensions.idx
